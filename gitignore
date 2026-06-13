@@ -1,0 +1,22 @@
+# ── Environment variables (NEVER commit real credentials) ────────
+.env
+
+# ── Dependencies ─────────────────────────────────────────────────
+node_modules/
+
+# ── MongoDB connection info ───────────────────────────────────────
+mongodbinfo.txt
+
+# ── Logs ─────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+
+# ── macOS ────────────────────────────────────────────────────────
+.DS_Store
+
+# ── Windows ──────────────────────────────────────────────────────
+Thumbs.db
+
+# ── IDE / Editor ─────────────────────────────────────────────────
+.vscode/
+.idea/
